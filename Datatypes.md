@@ -42,7 +42,7 @@
 | is_backing | Boolean | true if backed by the authenticated user
 | launched_at | Datetime
 | updated_at | Datetime
-| country | ISO Code of the country the project is from
+| country | String | ISO Code of the country the project is from
 | video | Object | contains height, width, and links to different formats of the video.
 | backers_count | Integer
 | friends | Users | Probably an array of authenticated user's friends that have backed this too?
