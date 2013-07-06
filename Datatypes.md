@@ -53,3 +53,14 @@
 | last_update_published_at | Datetime
 | rewards | Rewards | A list of all the Rewards available for this project
 | embed | | Object | An object with a `card` containing HTML for an iFrame.
+
+### Category
+| Name        | Type           | Description  |
+| ------------- |-------------| -----|
+| id | Integer | 
+| name | String |
+| position | Integer | 
+| projects_count | Integer |
+| urls | Object | contains references to related web and api urls
+| parent_id | Integer |
+| parent | Object | Parent category
