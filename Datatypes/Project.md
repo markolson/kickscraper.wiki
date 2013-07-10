@@ -6,7 +6,7 @@
 | blurb | String
 | goal | Float
 | pledged| Float
-| state | String | a string of 'live', 'successful', or 'failed'
+| state | String | a string of 'live', 'successful', 'failed', 'suspended', 'deleted', or 'canceled'
 | currency | String | ISO code of the currency type
 | currency_symbol | String
 | deadline | Datetime
