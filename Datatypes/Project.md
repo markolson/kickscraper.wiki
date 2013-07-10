@@ -29,5 +29,5 @@
 | comments_count | Integer
 | updates_count | Integer
 | last_update_published_at | Datetime
-| rewards | [[Rewards | Rewards]] | A list of all the Rewards available for this project
+| rewards | [[Rewards | Reward]] | A list of all the Rewards available for this project
 | embed | Object | An object with a `card` containing HTML for an iFrame.
