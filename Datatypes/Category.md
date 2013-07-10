@@ -1,4 +1,3 @@
-### Category
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|
 | id | Integer | 

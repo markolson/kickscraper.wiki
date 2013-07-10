@@ -1,5 +1,3 @@
-### User Urls
-
 #### Web
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|

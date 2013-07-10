@@ -1,5 +1,3 @@
-### Category Urls
-
 #### Web
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|

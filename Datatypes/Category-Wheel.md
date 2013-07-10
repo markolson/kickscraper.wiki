@@ -1,4 +1,3 @@
-### Category Wheel
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|
 | backed_projects_count | Integer 

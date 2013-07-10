@@ -1,4 +1,3 @@
-### Location
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|
 | id | Integer | 

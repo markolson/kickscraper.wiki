@@ -1,4 +1,3 @@
-### Reward
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|
 | id | Integer |

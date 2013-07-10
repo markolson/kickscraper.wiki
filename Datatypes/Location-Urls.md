@@ -1,5 +1,3 @@
-### Location Urls
-
 #### Web
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|

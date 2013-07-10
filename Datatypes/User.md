@@ -1,4 +1,3 @@
-### User
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|
 | id | Integer | 
