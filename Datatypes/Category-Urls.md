@@ -1,11 +1,11 @@
 ### Category Urls
 
-## Web
+#### Web
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|
 | discover | String | 
 
-## Api
+#### Api
 | Name        | Type           | Description  |
 | ------------- |-------------| -----|
 | projects | String | 
