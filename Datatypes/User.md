@@ -5,7 +5,7 @@
 | name | String | 
 | slug | String | the vanity url, if set
 | avatar | Object | contains references to `large`, `medium`, `small`, and `thumb` images of the user's profile picture
-| urls | Object | contains references to related web and api urls
+| urls | [[User Urls | User-Urls]] | contains references to related web and api urls
 | location | [[Location | Location]] | contains geolocation data
 | biography| String 
 | backed_projects_count | Integer
@@ -19,4 +19,4 @@
 | notifiy_*  | Boolean | Lots of notification options for the mobile app
 | *backed_projects* | [[Projects | Project]] | A list of projects you've backed 
 | *starred_projects* | [[Projects | Project]] | A list of projects you've backed
-| category_wheel | [[Categories Backed | Category-Wheel]] | That 'Trivial Pursuits' style wheel on your profile
+| category_wheel | [[Category Wheel | Category-Wheel]] | That 'Trivial Pursuits' style wheel on your profile
