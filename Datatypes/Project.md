@@ -25,8 +25,8 @@
 | friends | Users | Probably an array of authenticated user's friends that have backed this too?
 | country_short_name | String
 | country_long_name | String 
-| comments_count | Integer
-| updates_count | Integer
+| comments.count | Integer
+| updates.count | Integer
 | last_update_published_at | Datetime
 | rewards | [[Rewards | Reward]] | A list of all the Rewards available for this project
 | embed | Object | An object with a `card` containing HTML for an iFrame.
