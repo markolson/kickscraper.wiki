@@ -30,3 +30,56 @@
 | last_update_published_at | Datetime
 | rewards | [[Rewards | Reward]] | A list of all the Rewards available for this project
 | embed | Object | An object with a `card` containing HTML for an iFrame.
+
+
+## Example Scripts
+
+### Output to Text File
+	=begin
+	https://github.com/markolson/kickscraper
+
+	This script pulls out the project goal, pledged amount, and the number of backers, and writes it to a text file for use in other tools.  Specifically written for use with streaming software.
+
+	Nav to the script dir, run this command:
+
+		ruby kickscrape.rb 'project name'
+
+	=end
+
+	require 'kickscraper'
+	Kickscraper.configure do |config|
+	  config.email = nil
+	  config.password = nil
+	  config.proxy = nil
+	end
+	c = Kickscraper.client
+	proj = c.search_projects(ARGV).first
+	if proj.empty?
+	  p "Unable to find project!"
+	else
+	  p "Found project!"
+	  p proj.name
+	  p "Goal: $" + proj.goal.to_s + "0"
+	  if proj.state == 'live'
+		while true
+			time = Time.new
+			puts time.strftime("%Y%m%d %H:%M:%S")
+			proj.goal
+			goal = proj.goal.to_s + "0"
+			proj.pledged
+			p "Pledged: $" + proj.pledged.to_s.chomp(".0")
+			p "Backers: " + proj.backers_count.to_s
+
+			backers = "Backers: " + proj.backers_count.to_s
+			File.open("backercount.txt", "w") { |f| f.write "#{backers}" }
+			
+			pledged = proj.pledged
+			pledged = pledged.to_s.chomp(".0")
+			File.open("pledged.txt", "w") { |f| f.write "#{proj.currency_symbol}#{pledged} / #{proj.currency_symbol}#{goal}" }
+			sleep 120
+		end
+	  else
+		p "Project not live!"
+		p proj.state.to_s
+	  end
+	end
